@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: langchain-course
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: black>=25.1.0
+Requires-Dist: isort>=6.0.1
+Requires-Dist: langchain>=0.3.27
+Requires-Dist: langchain-classic>=1.0.0
+Requires-Dist: langchain-community>=0.3.27
+Requires-Dist: langchain-openai>=0.3.31
+Requires-Dist: langchain-pinecone>=0.2.11
+Requires-Dist: langchainhub>=0.1.21
+Requires-Dist: python-dotenv>=1.1.1
+Requires-Dist: dotenv>=0.9.9
+Requires-Dist: google-genai>=2.7.0
+Requires-Dist: langchain-google-genai>=4.2.4
+Requires-Dist: langchain-text-splitters>=1.1.2

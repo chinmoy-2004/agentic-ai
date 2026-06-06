@@ -1,0 +1,96 @@
+## 1. Password Reset Policy
+
+If a customer forgets their password:
+
+1. Direct them to the login page.
+2. Ask them to click "Forgot Password".
+3. A password reset link will be sent to their registered email.
+4. The reset link expires after 30 minutes.
+
+---
+
+## 2. Refund Policy
+
+Customers are eligible for a refund if:
+
+* The payment was deducted multiple times.
+* The service was not delivered after successful payment.
+* A technical issue prevented service usage.
+
+Refund requests require:
+
+* Order ID
+* Registered Email
+* Transaction ID
+
+Refund processing time: 5–7 business days.
+
+---
+
+## 3. Subscription Activation Policy
+
+After successful payment:
+
+* Subscription activation may take up to 15 minutes.
+* If activation has not occurred after 15 minutes, verify payment status.
+* Escalate to the billing team if payment is confirmed but subscription remains inactive.
+
+---
+
+## 4. Account Access Policy
+
+For login issues:
+
+* Verify the customer's registered email.
+* Confirm that the account is not suspended.
+* Suggest password reset before escalating.
+
+---
+
+## 5. Service Outage Policy
+
+If users report that the platform is unavailable:
+
+1. Check system status.
+2. Verify whether a known outage exists.
+3. Inform the user that the engineering team is investigating.
+4. Mark the ticket as High Priority.
+
+---
+
+## 6. Feature Request Policy
+
+For new feature requests:
+
+* Record the request.
+* Categorize it as "Feature Request".
+* Assign Low Priority unless it affects critical business operations.
+* Forward feedback to the product team.
+
+---
+
+## 7. Ticket Priority Guidelines
+
+### Critical
+
+* Complete system outage
+* Security breach
+* Data loss
+
+### High
+
+* Payment failures
+* Subscription activation failures
+* Major functionality unavailable
+
+### Medium
+
+* Login issues
+* Performance degradation
+* Single-user technical problems
+
+### Low
+
+* Feature requests
+* UI suggestions
+* General inquiries

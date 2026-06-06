@@ -1,0 +1,18 @@
+[project]
+name = "sec1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain",
+    "dotenv>=0.9.9",
+    "langchain-google-genai>=4.2.3",
+    "langchain-core>=1.4.0",
+    "google-genai>=1.75.0",
+    "langsmith>=0.8.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
